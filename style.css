@@ -1,0 +1,66 @@
+body {
+    background-color: rgb(20, 20, 20);
+}
+
+.experience {
+    text-align: center;
+    width: 800px;
+    padding-left: 520px;
+}
+
+.experience .google {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.experience .apple {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.experience .meta {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.experience p {
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 90px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1a1a1a;
+    color: rgba(197, 197, 197, 1);
+}
+
+footer .con_par {
+    width: 750px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    padding-left: 550px;
+}
+
+footer .gmail {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+footer .gmail img {
+    width: 20px;
+    height: 20px;
+}
+
+footer .gmail a {
+    color: rgba(197, 197, 197, 1);
+    text-decoration: none;
+    font-size: 14px;
+}
